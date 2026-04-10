@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "/Users/anand/Documents/local/.venv/bin/mcp",
+      "args": [
+        "run",
+        "/Users/anand/Documents/local/weather.py:app"
+      ],
+      "disabled": false
+    }
+  }
+}
